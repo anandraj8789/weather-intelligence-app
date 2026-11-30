@@ -1,0 +1,6 @@
+{
+  "name": "Strata Weather",
+  "description": "Responsive Weather Intelligence App powered by Open-Meteo Geocoding and Forecast APIs with 7-day forecast cards, temperature trend chart, and actionable planning advisories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
